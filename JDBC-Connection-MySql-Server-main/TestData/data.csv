@@ -1,0 +1,11 @@
+book_no,title,sub_code,author,publisher,status,yop,price
+BI001,Clones,BIO,Ian,XYZ,S,1997,700
+CH001,RNA,CHE,Def,Poi,S,1998,701
+CH002,RNA,CHE,Ghi,Asd,S,1999,702
+MA001,Genetics,MAT,Jkl,Ree,S,2000,703
+MA002,Algebra,MAT,Mno,Cnmj,S,2001,704
+MA003,Calculus,MAT,Pqr,Namey,S,2002,705
+PH001,Physics,PHY,Sty,Namez,S,2003,706
+LI008,Literature,LIT,Lkj,Nameo,S,2004,707
+PH002,Quantum,PHY,Uts,Nameq,S,2005,708
+BI010,Biology,BIO,Yan,Xyz,S,2006,709
